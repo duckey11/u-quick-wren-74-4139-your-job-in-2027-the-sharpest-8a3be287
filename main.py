@@ -1,13 +1,13 @@
 """Entry for u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287.
 
-Writes one single-sentence line (117 characters) to /output/entry.txt.
+Writes one single-sentence line (119 characters) to /output/entry.txt.
 Deterministic: stdlib only, no randomness, no time, no network.
 """
 
 import os
 
 ENTRY = (
-    "By 2027, AI will scan your résumé in six seconds, "
+    "By 2027, AI will reject your résumé in six seconds, "
     "and the recruiter will spend the other six pretending they read it."
 )
 
